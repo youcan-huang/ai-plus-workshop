@@ -62,6 +62,25 @@
   .host-avatar{ width:132px; height:132px; margin:0 auto 26px; position:relative; }
   .host-avatar img{ width:132px; height:132px; border-radius:50%; object-fit:cover; border:3px solid rgba(255,255,255,.18); box-shadow:0 10px 34px rgba(0,0,0,.34); }
   .host-monogram{ display:none; width:132px; height:132px; border-radius:50%; align-items:center; justify-content:center; font-family:Georgia,"Songti SC",serif; font-size:60px; color:#fff; background:var(--grad); border:3px solid rgba(255,255,255,.18); box-shadow:0 10px 34px rgba(0,0,0,.34); }
+  /* 五大障碍 */
+  .ob-layers{ max-width:780px; margin:50px auto 0; display:flex; flex-direction:column; gap:12px; }
+  .ob-layer{ display:flex; gap:18px; align-items:flex-start; background:var(--card-bg); border:1px solid var(--card-border); border-left:3px solid var(--accent); border-radius:14px; padding:18px 22px; box-shadow:var(--shadow-sm); transition:transform .25s, box-shadow .25s; }
+  .ob-layer:hover{ transform:translateX(4px); box-shadow:var(--shadow-md); }
+  .ob-num{ flex:none; width:34px; height:34px; border-radius:50%; background:var(--grad); color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; font-size:15px; margin-top:2px; }
+  .ob-body h4{ font-size:1.08rem; font-weight:700; margin-bottom:9px; }
+  .ob-chips{ display:flex; flex-wrap:wrap; gap:7px; }
+  .ob-chips span{ font-size:.82rem; color:var(--text-secondary); background:var(--section-bg); border-radius:7px; padding:4px 11px; }
+  .ob-punch{ max-width:720px; margin:44px auto 0; text-align:center; font-size:clamp(1.2rem,2.6vw,1.7rem); font-weight:700; line-height:1.5; letter-spacing:-.01em; color:var(--text); }
+  .ob-punch b{ color:var(--accent2); }
+  /* 场次 */
+  .hero-dates{ margin-top:20px; font-size:.92rem; color:var(--text-secondary); }
+  .hero-dates b{ color:var(--accent2); font-weight:600; }
+  .sessions{ display:flex; gap:16px; justify-content:center; flex-wrap:wrap; margin:34px auto 4px; }
+  .sess{ background:var(--card-bg); border:1px solid var(--card-border); border-top:3px solid var(--accent); border-radius:16px; padding:22px 32px; min-width:210px; box-shadow:var(--shadow-sm); }
+  .sess .sx{ font-size:.78rem; font-weight:600; letter-spacing:.08em; color:var(--accent2); }
+  .sess .sd{ font-size:1.5rem; font-weight:700; margin:6px 0 3px; }
+  .sess .sc{ font-size:.95rem; color:var(--text-secondary); }
+  .sess .sb{ display:inline-block; margin-top:11px; font-size:.7rem; font-weight:600; color:#fff; background:var(--accent2); border-radius:100px; padding:3px 11px; }
   /* Studio (10x) */
   .studio-section{ background:var(--section-bg); }
   .tenx-wrap{ text-align:center; margin:48px 0 8px; }
@@ -168,6 +187,7 @@
       <span class="tag">千万级 知识 · 教育 · IP 一把手</span>
     </div>
     <a href="#apply" class="btn-primary">申请加入 →</a>
+    <div class="hero-dates">首期 · <b>7/2–3 北京</b> ｜ 二期 · <b>7 月底 深圳</b></div>
   </div>
   <div class="scroll-hint"><div class="scroll-dot"></div></div>
 </section>
@@ -248,7 +268,7 @@
 <section id="who">
   <div class="container fade-in">
     <div class="section-title">这是给谁的</div>
-    <div class="section-subtitle">不是给想"了解 AI"的人，是给想"被 AI 重新武装一遍"的一把手。</div>
+    <div class="section-subtitle">不是给想"了解 AI"的人，是给想"被 AI 重新武装一遍"的一把手和超级个体。</div>
     <div class="who-tags">
       <div class="who-tag">年收入<b> 千万级 </b>的知识 / 教育 / IP 型创始人、一把手</div>
       <div class="who-tag">已经在用 AI，但心里清楚<b> 还远没用到点上 </b></div>
@@ -259,19 +279,63 @@
 </section>
 
 <!-- Days -->
-<section class="studio-section" id="days">
+<!-- Obstacles -->
+<section class="studio-section" id="obstacles">
   <div class="container">
-    <div class="fade-in">
-      <div class="section-title">这两天一夜，你会经历什么</div>
-      <div class="section-subtitle">不听课、不看干货 PPT——全程亲手干。</div>
+    <div class="fade-in" style="text-align:center">
+      <div class="hero-label" style="color:var(--accent2)">先看清问题</div>
+      <div class="section-title">实现不了 AI 10× 效能的五大障碍</div>
+      <div class="section-subtitle" style="margin:0 auto">从前到后，大部分人会卡在这五层。对号入座——看看你卡在哪几层。</div>
     </div>
-    <div class="timeline fade-in">
-      <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">DAY 1 · 上午</div><div class="tl-title">重装你自己 · 搭好工作台</div><div class="tl-desc">从零搭起一个只属于你的 AI 工作台——它读你的资料、守你的规矩、懂你这个人。</div></div>
-      <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">DAY 1 · 下午</div><div class="tl-title">干一件真活 · 亲身体会 10×</div><div class="tl-desc">拿你明天真要交、平时要花几天的一件真活，用它当场干出来，自己算算快了几倍。那一下的"我靠"，是真的。</div></div>
-      <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">DAY 1 · 当晚</div><div class="tl-title">做出你的第一个 Skill · 连接</div><div class="tl-desc">把白天那件活背后的判断，做成你的第一个 Skill——以后每次都自动照你的标准来。再听听一屋子一把手这天的"我靠"时刻。</div></div>
-      <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">DAY 2 · 上午</div><div class="tl-title">标杆解码 · 它对我有什么借鉴</div><div class="tl-desc">挑一个让你眼馋的标杆，用 AI 把它拆透，逼出"这对我的生意到底有什么可借鉴、可迁移的"。</div></div>
-      <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">DAY 2 · 下午</div><div class="tl-title">共创一个 AI 新产品 · 路演</div><div class="tl-desc">几个人一组，给老板做一个 AI 新产品——每人建一个 Skill、合成一场真发布，最后像发新品一样路演。</div></div>
-      <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">收口</div><div class="tl-title">这不是结束，是起点</div><div class="tl-desc">重新看一眼两天前的你，和现在的你。你已经是一个再也回不去的人。</div></div>
+    <div class="ob-layers fade-in">
+      <div class="ob-layer"><div class="ob-num">1</div><div class="ob-body"><h4>基础配置 + 开通</h4><div class="ob-chips"><span>模型</span><span>VPN</span><span>知识库</span><span>工作平台</span><span>常见接口</span></div></div></div>
+      <div class="ob-layer"><div class="ob-num">2</div><div class="ob-body"><h4>习惯养成</h4><div class="ob-chips"><span>语音沟通</span><span>万事问 AI</span><span>AI-first</span><span>沟通协作方式</span></div></div></div>
+      <div class="ob-layer"><div class="ob-num">3</div><div class="ob-body"><h4>Harness 搭建</h4><div class="ob-chips"><span>知识库开通</span><span>一站式工作台</span><span>user.md + claude / agents.md 配置</span></div></div></div>
+      <div class="ob-layer"><div class="ob-num">4</div><div class="ob-body"><h4>Skill + Agent</h4><div class="ob-chips"><span>调度</span><span>制作</span><span>使用</span><span>协同</span></div></div></div>
+      <div class="ob-layer"><div class="ob-num">5</div><div class="ob-body"><h4>场景打通</h4><div class="ob-chips"><span>会议</span><span>辅助决策</span><span>个人学习</span><span>重要项目管理</span><span>数据指标监测 + 分析</span><span>创新测试</span></div></div></div>
+    </div>
+    <p class="ob-punch fade-in">在这些背景之下，<b>99% 的人只能把 AI 当工具</b>，<br>无法拥有自己一站式的 AI 工作台。</p>
+  </div>
+</section>
+
+<!-- Days -->
+<section id="days">
+  <div class="container">
+    <div class="fade-in" style="text-align:center">
+      <div class="section-title">两天一夜，带你翻过这几关</div>
+      <div class="section-subtitle" style="margin:0 auto">前面那五层，这两天一夜，我们手把手把你一关关送上去 ↓</div>
+    </div>
+    <svg class="node-illo fade-in" viewBox="0 0 920 392" xmlns="http://www.w3.org/2000/svg" aria-label="两天一夜如何带你翻过障碍" font-family="-apple-system,PingFang SC,sans-serif">
+      <defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6B8E5A"/><stop offset="1" stop-color="#A14B3B"/></linearGradient></defs>
+      <path d="M40,384 L40,300 L225,300 L225,250 L410,250 L410,200 L595,200 L595,150 L780,150 L780,384 Z" fill="#EBF0E6"/>
+      <g stroke="#6B8E5A" stroke-width="3" stroke-linecap="round">
+        <line x1="40" y1="300" x2="225" y2="300"/><line x1="225" y1="250" x2="410" y2="250"/>
+        <line x1="410" y1="200" x2="595" y2="200"/><line x1="595" y1="150" x2="780" y2="150"/>
+      </g>
+      <path d="M70,332 L150,300 L300,250 L490,200 L690,150 L795,120" fill="none" stroke="#A14B3B" stroke-width="2.5" stroke-dasharray="2 7" stroke-linecap="round"/>
+      <circle cx="838" cy="106" r="46" fill="url(#cg)" opacity="0.13"/><circle cx="838" cy="106" r="33" fill="url(#cg)"/>
+      <text x="838" y="102" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">超级</text>
+      <text x="838" y="119" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">个体</text>
+      <circle cx="62" cy="332" r="6" fill="#A39C8C"/>
+      <text x="70" y="360" text-anchor="middle" fill="#A39C8C" font-size="12">大多数人卡在这</text>
+      <g text-anchor="middle">
+        <text x="132" y="268" font-size="11.5" fill="#A14B3B">过「基础配置」</text>
+        <text x="132" y="288" font-size="14.5" font-weight="700" fill="#46603A">① 配好你的"大脑"</text>
+        <text x="317" y="218" font-size="11.5" fill="#A14B3B">过「Harness 搭建」</text>
+        <text x="317" y="238" font-size="14.5" font-weight="700" fill="#46603A">② 一站式工作台</text>
+        <text x="502" y="168" font-size="11.5" fill="#A14B3B">过「场景串联」</text>
+        <text x="502" y="188" font-size="14.5" font-weight="700" fill="#46603A">③ 实战体会 10×</text>
+        <text x="687" y="118" font-size="11.5" fill="#A14B3B">DAY 2</text>
+        <text x="687" y="138" font-size="14.5" font-weight="700" fill="#46603A">④ 调研 + 共创路演</text>
+      </g>
+    </svg>
+    <p style="text-align:center;max-width:700px;margin:18px auto 0;font-size:14px;color:var(--accent);background:rgba(70,96,58,.07);border-radius:10px;padding:10px 18px;display:inline-block;left:50%;position:relative;transform:translateX(-50%)">🎙 全程语音输入 · 万事问 AI——「习惯养成」这一关，贯穿两天每一个动作。</p>
+    <div class="timeline fade-in" style="max-width:760px;margin:48px auto 0">
+      <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">DAY 1 · 模块 ①</div><div class="tl-title">顶级模型配置 · 配好你的"大脑"</div><div class="tl-desc">手把手帮你开通、配置好顶级模型——先把 AI 的"大脑"装到位。<b style="color:var(--accent)">过「基础配置」这一关。</b></div></div>
+      <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">DAY 1 · 模块 ②</div><div class="tl-title">个人一站式工作台</div><div class="tl-desc">带你搭好个人的 Harness 和知识库，整合成一个一站式工作台——软件越用越少。<b style="color:var(--accent)">过「Harness 搭建」这一关。</b></div></div>
+      <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">DAY 1 · 模块 ③</div><div class="tl-title">实战效能提升 · 亲身体会 10×</div><div class="tl-desc">拿真实项目，当场体会 10 倍以上效能；学会知识库的调用、回流，以及 Skill / Agent 体系怎么搭配。<b style="color:var(--accent)">过「场景串联」这一关。</b></div></div>
+      <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">DAY 2 · 上午</div><div class="tl-title">一次 AI 高度加持的商业调研</div><div class="tl-desc">用 AI 把一个标杆 / 行业彻底拆透，逼出"这对我的生意到底有什么借鉴"。</div></div>
+      <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">DAY 2 · 下午</div><div class="tl-title">共创一个 AI 新产品 · 路演</div><div class="tl-desc">几人一组，给老板做一个 AI 新产品——每人建一个 Skill、合成一场真发布，像发新品一样路演。</div></div>
     </div>
   </div>
 </section>
@@ -327,7 +391,11 @@
 <section class="apply-section" id="apply">
   <div class="container fade-in">
     <div class="section-title">申请加入</div>
-    <div class="section-subtitle" style="margin:0 auto">小班闭门，需简单申请。填完我们会和你确认是否适配、再发后续。</div>
+    <div class="section-subtitle" style="margin:0 auto">小班闭门，每期限额。选好你想参加的场次，填完我们会和你确认是否适配。</div>
+    <div class="sessions fade-in">
+      <div class="sess"><div class="sx">第一期</div><div class="sd">7 月 2–3 日</div><div class="sc">北京</div><div class="sb">首期开营</div></div>
+      <div class="sess"><div class="sx">第二期</div><div class="sd">约 7 月底</div><div class="sc">深圳</div></div>
+    </div>
     <div class="apply-embed">
       <iframe class="feishu-embed" src="https://j6do2700cg.feishu.cn/share/base/shrcnKCq8YdDGRjBBHV659pJ9If" allow="clipboard-write" loading="lazy"></iframe>
       <p class="apply-note">填不开？<a href="https://j6do2700cg.feishu.cn/share/base/shrcnKCq8YdDGRjBBHV659pJ9If" target="_blank" style="color:var(--accent)">点这里在新页面打开申请表 →</a></p>
