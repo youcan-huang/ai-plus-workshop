@@ -81,6 +81,15 @@
   .sess .sd{ font-size:1.5rem; font-weight:700; margin:6px 0 3px; }
   .sess .sc{ font-size:.95rem; color:var(--text-secondary); }
   .sess .sb{ display:inline-block; margin-top:11px; font-size:.7rem; font-weight:600; color:#fff; background:var(--accent2); border-radius:100px; padding:3px 11px; }
+  /* 完课福利 */
+  .bonus-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; max-width:900px; margin:48px auto 0; }
+  .bonus-card{ background:var(--paper); border:1px solid var(--line); border-top:3px solid var(--accent2); border-radius:14px; padding:24px 20px; text-align:center; box-shadow:var(--shadow-sm); transition:transform .25s, box-shadow .25s; }
+  .bonus-card:hover{ transform:translateY(-3px); box-shadow:var(--shadow-md); }
+  .bonus-card .bi{ font-size:1.7rem; margin-bottom:10px; }
+  .bonus-card h4{ font-size:1rem; font-weight:600; }
+  .bonus-card.more{ background:var(--sage-bg); border-top-color:var(--accent); display:flex; flex-direction:column; align-items:center; justify-content:center; }
+  .bonus-card.more h4{ color:var(--accent); }
+  @media(max-width:768px){ .bonus-grid{ grid-template-columns:1fr; } }
   /* Studio (10x) */
   .studio-section{ background:var(--section-bg); }
   .tenx-wrap{ text-align:center; margin:48px 0 8px; }
@@ -354,6 +363,25 @@
       <div class="take-card"><div class="tk">🚀</div><h3>一个能跑的 AI 产品雏形</h3><p>外加一份对你生意的标杆借鉴报告。</p></div>
       <div class="take-card"><div class="tk">🧭</div><h3>一套再也回不去的做事方式</h3><p>从"用 AI"到"指挥一支 AI 团队"的视角。</p></div>
       <div class="take-card"><div class="tk">🤝</div><h3>一屋子同段位的人</h3><p>同频的一把手，从这两天起是一个圈。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Bonus -->
+<section id="bonus">
+  <div class="container">
+    <div class="fade-in" style="text-align:center">
+      <div class="hero-label" style="color:var(--accent2)">完课福利 · 老黄私藏</div>
+      <div class="section-title">结课就送：我每天在用的 10+ 精品 Skill</div>
+      <div class="section-subtitle" style="margin:0 auto">完课后，把我作为「一号位」高频在用的工作流原样打包送你——<b>不少于 10 个精品 Skill 与工作流</b>。</div>
+    </div>
+    <div class="bonus-grid fade-in">
+      <div class="bonus-card"><div class="bi">✍️</div><h4>个人 IP 深度内容创作</h4></div>
+      <div class="bonus-card"><div class="bi">🎙️</div><h4>会议录音 + 实时处理</h4></div>
+      <div class="bonus-card"><div class="bi">🧭</div><h4>辅助决策与分析</h4></div>
+      <div class="bonus-card"><div class="bi">📚</div><h4>知识库搭建</h4></div>
+      <div class="bonus-card"><div class="bi">🧠</div><h4>个人深度学习</h4></div>
+      <div class="bonus-card more"><div class="bi">＋</div><h4>…等 10+ 精品 Skill / 工作流</h4></div>
     </div>
   </div>
 </section>
